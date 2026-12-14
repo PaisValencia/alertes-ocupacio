@@ -2,7 +2,23 @@
   "font": "boe",
   "titol": "BOE: convocatòries de filologia i llengua (territoris de parla catalana i Estat)",
   "descripcio": "Oposicions i concursos del BOE (secció II.B) filtrats per paraules clau. Termini estimat.",
-  "actualitzat": "2026-12-13T07:00:24+00:00",
-  "total": 0,
-  "convocatories": []
+  "actualitzat": "2026-12-14T07:02:01+00:00",
+  "total": 1,
+  "convocatories": [
+    {
+      "id": "BOE-A-2026-26212",
+      "font": "BOE",
+      "titol": "Resolución de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "organisme": "UNIVERSIDADES",
+      "data_publicacio": "2026-12-14",
+      "font_publicacio": "BOE",
+      "enllac": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26212",
+      "pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-A-2026-26212.pdf",
+      "termini_text": "plazo de presentación de solicitudes es de veinte días naturales",
+      "data_fi": "2027-01-04",
+      "termini_estimat": true,
+      "reservada": true,
+      "motiu": "Filología Catalana"
+    }
+  ]
 }

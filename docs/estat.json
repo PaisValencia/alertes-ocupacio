@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-13T07:00:18+00:00",
+  "actualitzat": "2026-12-14T07:01:52+00:00",
   "fonts": {
     "cido": {
       "nom": "CIDO, Catalunya (API oficial)",
@@ -10,7 +10,7 @@
     "boe": {
       "nom": "BOE (API oficial)",
       "ok": true,
-      "total": 0,
+      "total": 1,
       "error": null
     },
     "bop_valencia": {
