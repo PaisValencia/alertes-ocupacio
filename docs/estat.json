@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-15T06:33:31+00:00",
+  "actualitzat": "2026-12-16T05:38:18+00:00",
   "fonts": {
     "cido": {
       "nom": "CIDO, Catalunya (API oficial)",
@@ -15,9 +15,9 @@
     },
     "bop_valencia": {
       "nom": "BOP de València (experimental)",
-      "ok": true,
-      "total": 1,
-      "error": null
+      "ok": false,
+      "total": 0,
+      "error": "RuntimeError: robots.txt no permet llegir bop.dival.es (es publica l'historial anterior)"
     }
   }
 }
