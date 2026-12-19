@@ -2,9 +2,24 @@
   "font": "boe",
   "titol": "BOE: convocatòries de filologia i llengua (territoris de parla catalana i Estat)",
   "descripcio": "Oposicions i concursos del BOE (secció II.B) filtrats per paraules clau. Termini estimat.",
-  "actualitzat": "2026-12-18T05:37:17+00:00",
-  "total": 1,
+  "actualitzat": "2026-12-19T05:30:26+00:00",
+  "total": 2,
   "convocatories": [
+    {
+      "id": "BOE-A-2026-26512",
+      "font": "BOE",
+      "titol": "Resolución de 14 de diciembre de 2026, de la Dirección General de Personal Docente, de la Conselleria de Educación, Cultura y Universidades, por la que se publica la convocatoria del procedimiento selectivo de concurso-oposición para ingreso, y procedimiento para la adquisición de nuevas especialidades, en los cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Catedráticos de Música y Artes Escénicas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño.",
+      "organisme": "COMUNITAT VALENCIANA",
+      "data_publicacio": "2026-12-18",
+      "font_publicacio": "BOE",
+      "enllac": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26512",
+      "pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26512.pdf",
+      "termini_text": "hasta el 29 de diciembre de 2026",
+      "data_fi": "2026-12-29",
+      "termini_estimat": false,
+      "reservada": false,
+      "motiu": "Lengua y Literatura Valenciana"
+    },
     {
       "id": "BOE-A-2026-26212",
       "font": "BOE",
