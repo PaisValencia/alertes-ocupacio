@@ -2,8 +2,8 @@
   "font": "cido",
   "titol": "CIDO: convocatòries de filologia i llengua a Catalunya",
   "descripcio": "Processos selectius i borses amb el termini obert (API oficial del CIDO, Diputació de Barcelona).",
-  "actualitzat": "2026-12-28T13:59:07+00:00",
-  "total": 4,
+  "actualitzat": "2026-12-29T13:23:10+00:00",
+  "total": 5,
   "convocatories": [
     {
       "id": "CIDO-22678046",
@@ -67,6 +67,27 @@
       "termini_estimat": false,
       "reservada": false,
       "motiu": "ització dels atles interactius de l'entonació del català"
+    },
+    {
+      "id": "CIDO-22125825",
+      "font": "CIDO",
+      "titol": "20 places de Cos de traductors i intèrprets de l'Estat",
+      "organisme": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+      "data_publicacio": "2026-12-28",
+      "font_publicacio": "CIDO (DOGC/BOE/BOP)",
+      "enllac": "https://cido.diba.cat/oposicions/22125825",
+      "inscripcio": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+      "sistema": "Oposició o prova",
+      "tipus_personal": "Funcionari",
+      "grup": "A1 - Grau universitari (correspondència amb llicenciatures)",
+      "borsa": false,
+      "requisits": "Llicenciatura, enginyeria, arquitectura o grau",
+      "altres_requisits": null,
+      "termini_text": "fins al 2027-01-27",
+      "data_fi": "2027-01-27",
+      "termini_estimat": false,
+      "reservada": false,
+      "motiu": "20 places de Cos de traduc"
     },
     {
       "id": "CIDO-21315857",
